@@ -18,6 +18,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Decode binary assets
+        run: |
+          base64 -d assets.tar.gz.b64 | tar -xzf -
+          rm assets.tar.gz.b64
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
