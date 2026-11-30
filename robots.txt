@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://sotithsim4-art.github.io/sugar-nails-spa/sitemap.xml
